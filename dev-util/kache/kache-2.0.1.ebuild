@@ -629,6 +629,8 @@ LICENSE+="
 SLOT="0"
 KEYWORDS="~amd64"
 
+RUST_MIN_VER="1.95"
+
 pkg_postinst() {
 	# Define our shared cache location
 	local cache_dir="${EROOT}/var/cache/kache"
